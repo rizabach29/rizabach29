@@ -104,7 +104,7 @@ A node editor built on `litegraph.js`, FastAPI microservices, a translator that 
 
 ## 🌐 Try the code yourself
 
-- 💌 [**My own wedding invitation**](https://github.com/rizabach29/invitation-2): I built it and shared it with friends, with a personal link for every guest, a message board and an admin dashboard. `TanStack Router` `Supabase`
+- 💌 [**My own wedding invitation**](https://github.com/rizabach29/invitation): I built it and shared it with friends, with animated scrolling, guest messages, an admin guest list and QR code scanning. `Next.js` `Supabase` `Framer Motion`
 
 ## 🛠️ Toolbox
 
